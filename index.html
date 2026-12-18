@@ -31,15 +31,21 @@ h2{font-family:Georgia,serif;font-weight:400;font-size:26px;text-align:center;ma
 .copy button{margin-top:12px;background:transparent;border:1px solid var(--ink);border-radius:999px;padding:9px 18px;font-size:13px;cursor:pointer}
 footer{margin-top:44px;text-align:center;color:var(--soft);font-size:12px;letter-spacing:.08em}
 @media(max-width:560px){h1{font-size:34px}.wrap{padding:28px 16px 48px}}
+.progress{position:absolute;left:50%;top:50%;width:160px;height:2px;margin-left:-80px;background:#e7e3dc;border-radius:2px;overflow:hidden;transition:opacity .4s}
+.progress.done{opacity:0}
+.progress .bar{height:100%;width:0;background:var(--gold);transition:width .2s}
 </style></head><body><div class="wrap">
 <header><div class="eyebrow">Porselen koleksiyonu</div><h1>TABAK01</h1>
 <p class="lead">Tabağı aşağıda 3D olarak çevirip yakınlaştırabilir, telefonunuzda artırılmış gerçeklik ile kendi masanızda gerçek boyutunda görebilirsiniz.</p></header>
 <div class="stage" style="position:relative">
-<model-viewer src="TABAK01.glb" ios-src="TABAK01.usdz" alt="TABAK01 porselen tabak"
- camera-controls auto-rotate auto-rotate-delay="1500" rotation-per-second="18deg" interaction-prompt="auto"
+<model-viewer src="TABAK01.glb?v=2" ios-src="TABAK01.usdz?v=2" alt="TABAK01 porselen tabak"
+ camera-controls touch-action="pan-y" auto-rotate auto-rotate-delay="2500" rotation-per-second="14deg" interaction-prompt="auto"
  ar ar-modes="webxr scene-viewer quick-look" ar-scale="fixed" ar-placement="floor"
- environment-image="neutral" exposure="1.05" shadow-intensity="0.7" shadow-softness="0.9"
- camera-orbit="0deg 55deg auto" min-camera-orbit="auto 0deg auto" max-camera-orbit="auto 180deg auto">
+ environment-image="aircraft_workshop_01_1k.hdr" exposure="1.3" tone-mapping="aces"
+ shadow-intensity="1" shadow-softness="1"
+ camera-orbit="-20deg 62deg auto" field-of-view="30deg" min-field-of-view="12deg" max-field-of-view="40deg"
+ min-camera-orbit="auto 0deg auto" max-camera-orbit="auto 180deg auto" interpolation-decay="120">
+<div class="progress" slot="progress-bar"><div class="bar"></div></div>
 <button slot="ar-button" class="ar-btn">Kendi mekânınızda görün</button>
 </model-viewer></div>
 <div class="hint">Sürükleyerek çevirin, iki parmakla yakınlaştırın.</div>
@@ -59,4 +65,11 @@ footer{margin-top:44px;text-align:center;color:var(--soft);font-size:12px;letter
 <pre id="links">iOS&#x27;ta önizleme linki (iPhone, Safari): https://frknfrkn2.github.io/Tabak-AR-nizleme/TABAK01.usdz
 Android&#x27;de önizleme linki (Chrome): https://frknfrkn2.github.io/Tabak-AR-nizleme/android.html
 Web&#x27;de önizleme linki (her tarayıcı): https://frknfrkn2.github.io/Tabak-AR-nizleme/</pre><button onclick="navigator.clipboard.writeText(document.getElementById('links').innerText);this.textContent='Kopyalandı'">Linkleri kopyala</button></div>
-<footer>TABAK01 · 3D ve AR önizleme</footer></div></body></html>
+<footer>TABAK01 · 3D ve AR önizleme</footer></div><script>
+document.querySelectorAll('model-viewer').forEach(function(mv){
+ var p=mv.querySelector('.progress'),b=p&&p.querySelector('.bar');
+ mv.addEventListener('progress',function(e){var t=e.detail.totalProgress;if(b)b.style.width=(t*100)+'%';if(p&&t>=1)p.classList.add('done');});
+});
+</script>
+<!-- Ortam ışığı: aircraft_workshop_01 (Poly Haven, CC0), google/model-viewer shared-assets kopyası -->
+</body></html>
