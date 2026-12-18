@@ -1,0 +1,62 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TABAK01 · 3D ve AR Önizleme</title>
+<meta name="robots" content="noindex,nofollow">
+<script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.4.0/model-viewer.min.js"></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#1c1b19;--soft:#6f6b64;--line:#e7e3dc;--bg:#faf8f4;--card:#ffffff;--gold:#a8895a}
+html,body{background:var(--bg);color:var(--ink);font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1080px;margin:0 auto;padding:40px 22px 64px}
+header{text-align:center;margin-bottom:28px}
+.eyebrow{letter-spacing:.32em;font-size:11px;text-transform:uppercase;color:var(--gold)}
+h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:44px;letter-spacing:.06em;margin:10px 0 8px}
+.lead{color:var(--soft);font-size:15px;line-height:1.6;max-width:560px;margin:0 auto}
+.stage{background:radial-gradient(ellipse at 50% 40%,#ffffff 0%,#f3f0ea 70%,#ece8e0 100%);border:1px solid var(--line);border-radius:22px;overflow:hidden}
+model-viewer{width:100%;height:min(68vh,620px);--poster-color:transparent;background:transparent}
+.hint{text-align:center;color:var(--soft);font-size:13px;padding:12px 0 16px}
+.ar-btn{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);background:var(--ink);color:#fff;border:0;border-radius:999px;padding:12px 22px;font-size:14px;letter-spacing:.04em;cursor:pointer}
+h2{font-family:Georgia,serif;font-weight:400;font-size:26px;text-align:center;margin:48px 0 6px}
+.sub{text-align:center;color:var(--soft);font-size:14px;margin-bottom:22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:12px}
+.card h3{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.card p{font-size:14px;line-height:1.55;color:var(--soft)}
+.card a.go{display:inline-block;text-align:center;background:var(--ink);color:#fff;text-decoration:none;border-radius:999px;padding:11px 18px;font-size:14px}
+.qr{display:flex;justify-content:center}
+.qr svg{width:150px;height:150px}
+.url{font-family:Menlo,Consolas,monospace;font-size:11.5px;color:var(--ink);background:#f5f2ec;border-radius:10px;padding:9px 10px;word-break:break-all}
+.copy{margin-top:40px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.copy pre{white-space:pre-wrap;word-break:break-all;font-family:Menlo,Consolas,monospace;font-size:12.5px;line-height:1.7;background:#f5f2ec;border-radius:12px;padding:16px}
+.copy button{margin-top:12px;background:transparent;border:1px solid var(--ink);border-radius:999px;padding:9px 18px;font-size:13px;cursor:pointer}
+footer{margin-top:44px;text-align:center;color:var(--soft);font-size:12px;letter-spacing:.08em}
+@media(max-width:560px){h1{font-size:34px}.wrap{padding:28px 16px 48px}}
+</style></head><body><div class="wrap">
+<header><div class="eyebrow">Porselen koleksiyonu</div><h1>TABAK01</h1>
+<p class="lead">Tabağı aşağıda 3D olarak çevirip yakınlaştırabilir, telefonunuzda artırılmış gerçeklik ile kendi masanızda gerçek boyutunda görebilirsiniz.</p></header>
+<div class="stage" style="position:relative">
+<model-viewer src="TABAK01.glb" ios-src="TABAK01.usdz" alt="TABAK01 porselen tabak"
+ camera-controls auto-rotate auto-rotate-delay="1500" rotation-per-second="18deg" interaction-prompt="auto"
+ ar ar-modes="webxr scene-viewer quick-look" ar-scale="fixed" ar-placement="floor"
+ environment-image="neutral" exposure="1.05" shadow-intensity="0.7" shadow-softness="0.9"
+ camera-orbit="0deg 55deg auto" min-camera-orbit="auto 0deg auto" max-camera-orbit="auto 180deg auto">
+<button slot="ar-button" class="ar-btn">Kendi mekânınızda görün</button>
+</model-viewer></div>
+<div class="hint">Sürükleyerek çevirin, iki parmakla yakınlaştırın.</div>
+<h2>Önizleme linkleri</h2><p class="sub">Cihazınıza uygun linki açın ya da QR kodu telefonun kamerasıyla okutun.</p>
+<div class="grid">
+<div class="card"><h3>iOS</h3><p>iPhone veya iPad'de Safari ile açın. Tabak AR Quick Look ile doğrudan masanızda, gerçek boyutunda açılır.</p>
+<a class="go" href="TABAK01.usdz" rel="ar"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="" width="1" height="1" style="display:none">iPhone'da AR ile aç</a>
+<div class="qr"><svg width="148" height="148" class="segno"><g transform="scale(4)"><path fill="#fff" d="M0 0h37v37h-37z"/><path class="qrline" stroke="#1c1b19" d="M2 2.5h7m1 0h1m1 0h3m1 0h5m2 0h3m2 0h7m-33 1h1m5 0h1m2 0h2m1 0h1m4 0h1m1 0h4m1 0h1m1 0h1m5 0h1m-33 1h1m1 0h3m1 0h1m2 0h5m1 0h1m1 0h1m2 0h2m2 0h1m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h1m2 0h2m1 0h2m2 0h1m2 0h1m1 0h1m2 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h4m1 0h2m2 0h1m2 0h1m1 0h3m1 0h1m1 0h3m1 0h1m-33 1h1m5 0h1m1 0h2m2 0h3m1 0h1m1 0h2m1 0h1m4 0h1m5 0h1m-33 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-25 1h5m1 0h4m3 0h4m-25 1h1m3 0h1m1 0h5m1 0h1m3 0h2m1 0h1m1 0h2m1 0h6m2 0h1m-33 1h1m2 0h3m1 0h1m1 0h1m2 0h3m1 0h1m6 0h1m1 0h1m3 0h3m-27 1h3m2 0h1m1 0h1m2 0h1m1 0h2m1 0h2m1 0h1m2 0h1m2 0h1m-28 1h4m2 0h1m2 0h1m2 0h1m2 0h2m2 0h2m1 0h2m5 0h2m-32 1h1m1 0h4m1 0h2m3 0h3m1 0h1m4 0h3m1 0h1m1 0h2m1 0h1m-29 1h1m3 0h4m1 0h1m3 0h1m3 0h2m1 0h1m3 0h1m1 0h1m-30 1h1m2 0h2m1 0h2m1 0h1m3 0h1m2 0h3m3 0h6m3 0h1m-32 1h4m4 0h1m2 0h4m2 0h2m2 0h1m1 0h4m-27 1h1m1 0h1m1 0h3m1 0h2m2 0h2m1 0h1m1 0h1m1 0h6m1 0h1m1 0h1m1 0h2m-32 1h1m1 0h2m6 0h3m2 0h1m2 0h1m4 0h1m1 0h1m3 0h3m-30 1h1m1 0h1m1 0h1m2 0h2m1 0h2m1 0h1m4 0h5m1 0h2m1 0h1m1 0h1m-31 1h5m3 0h2m1 0h2m3 0h5m4 0h2m3 0h1m-31 1h4m1 0h1m1 0h3m4 0h1m1 0h1m1 0h1m2 0h3m1 0h1m1 0h2m1 0h2m-33 1h2m1 0h2m2 0h4m7 0h1m1 0h2m1 0h1m1 0h1m1 0h1m2 0h2m-30 1h1m3 0h1m1 0h1m4 0h1m1 0h2m3 0h1m2 0h3m2 0h1m2 0h1m-30 1h2m3 0h2m3 0h2m1 0h3m1 0h1m1 0h4m1 0h1m4 0h1m-32 1h2m1 0h4m1 0h2m2 0h3m2 0h2m1 0h2m2 0h8m-24 1h2m2 0h5m1 0h1m3 0h1m1 0h1m3 0h1m1 0h2m-32 1h7m1 0h3m1 0h1m1 0h2m1 0h2m3 0h1m1 0h1m1 0h1m1 0h2m1 0h1m-32 1h1m5 0h1m2 0h1m4 0h4m1 0h4m1 0h1m3 0h1m3 0h1m-33 1h1m1 0h3m1 0h1m1 0h2m1 0h5m1 0h1m2 0h1m1 0h1m1 0h6m1 0h2m-33 1h1m1 0h3m1 0h1m3 0h3m4 0h1m1 0h1m6 0h3m1 0h1m-31 1h1m1 0h3m1 0h1m2 0h1m1 0h1m1 0h4m1 0h1m1 0h1m1 0h2m1 0h6m-31 1h1m5 0h1m2 0h1m4 0h1m1 0h2m3 0h6m2 0h1m-30 1h7m1 0h4m2 0h2m1 0h1m1 0h3m1 0h4m5 0h1"/></g></svg></div><div class="url">https://frknfrkn2.github.io/Tabak-AR-nizleme/TABAK01.usdz</div></div>
+<div class="card"><h3>Android</h3><p>Android telefonda Chrome ile açın. Tabak Google'ın AR görüntüleyicisinde açılır; Google uygulaması ve ARCore desteği gerekir.</p>
+<a class="go" href="android.html">Android'de AR ile aç</a>
+<div class="qr"><svg width="148" height="148" class="segno"><g transform="scale(4)"><path fill="#fff" d="M0 0h37v37h-37z"/><path class="qrline" stroke="#1c1b19" d="M2 2.5h7m5 0h1m1 0h1m3 0h1m7 0h7m-33 1h1m5 0h1m1 0h1m3 0h3m2 0h1m3 0h2m1 0h1m1 0h1m5 0h1m-33 1h1m1 0h3m1 0h1m1 0h1m1 0h1m2 0h1m1 0h2m1 0h1m1 0h4m2 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h3m6 0h1m2 0h2m2 0h1m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m4 0h1m3 0h1m1 0h3m1 0h1m1 0h2m1 0h1m1 0h3m1 0h1m-33 1h1m5 0h1m2 0h1m6 0h1m1 0h1m2 0h1m4 0h1m5 0h1m-33 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-25 1h1m3 0h1m1 0h1m3 0h1m1 0h1m-21 1h1m5 0h1m1 0h1m1 0h1m1 0h6m2 0h1m1 0h1m1 0h3m2 0h3m-31 1h1m1 0h3m4 0h1m1 0h1m1 0h1m2 0h1m1 0h1m2 0h2m4 0h3m-31 1h2m3 0h3m1 0h3m3 0h2m1 0h1m1 0h2m2 0h1m1 0h1m1 0h1m1 0h1m-29 1h1m1 0h2m2 0h1m3 0h1m1 0h3m1 0h1m3 0h2m1 0h1m1 0h6m-33 1h1m5 0h1m4 0h4m1 0h1m3 0h1m3 0h1m1 0h2m3 0h1m-31 1h3m5 0h1m3 0h2m1 0h1m2 0h3m1 0h1m1 0h3m1 0h1m1 0h2m-28 1h3m1 0h5m6 0h1m4 0h7m-31 1h1m3 0h1m2 0h2m3 0h1m1 0h1m4 0h1m4 0h1m1 0h1m1 0h2m1 0h1m-33 1h7m4 0h2m1 0h1m2 0h1m1 0h1m2 0h4m1 0h2m1 0h1m1 0h1m-33 1h2m1 0h2m2 0h6m1 0h2m2 0h4m1 0h1m2 0h1m2 0h2m1 0h1m-29 1h5m4 0h1m1 0h1m1 0h1m1 0h1m3 0h1m1 0h1m1 0h1m1 0h2m1 0h1m-31 1h1m2 0h1m4 0h2m1 0h4m1 0h3m2 0h2m1 0h1m1 0h4m-31 1h1m2 0h4m1 0h2m1 0h1m1 0h1m2 0h1m4 0h4m1 0h3m-30 1h2m1 0h1m5 0h1m1 0h3m2 0h1m1 0h2m1 0h3m3 0h2m1 0h1m-31 1h1m1 0h6m2 0h1m2 0h1m1 0h1m1 0h2m1 0h1m1 0h1m2 0h1m3 0h3m-32 1h1m1 0h4m2 0h4m1 0h1m4 0h3m5 0h6m-32 1h3m3 0h1m1 0h1m1 0h1m1 0h5m1 0h1m1 0h1m1 0h7m1 0h2m-24 1h1m3 0h2m1 0h6m1 0h1m1 0h1m3 0h1m1 0h1m1 0h1m-33 1h7m4 0h1m2 0h3m4 0h4m1 0h1m1 0h1m1 0h2m-32 1h1m5 0h1m2 0h1m1 0h4m1 0h1m2 0h1m2 0h3m3 0h3m-31 1h1m1 0h3m1 0h1m4 0h2m4 0h1m1 0h1m2 0h1m1 0h6m-30 1h1m1 0h3m1 0h1m5 0h2m3 0h4m1 0h1m2 0h1m1 0h2m1 0h3m-33 1h1m1 0h3m1 0h1m2 0h1m5 0h2m2 0h2m1 0h3m2 0h3m1 0h2m-33 1h1m5 0h1m3 0h1m3 0h1m1 0h1m1 0h2m5 0h4m1 0h1m-31 1h7m1 0h1m1 0h2m1 0h1m3 0h1m5 0h2m2 0h1m3 0h1"/></g></svg></div><div class="url">https://frknfrkn2.github.io/Tabak-AR-nizleme/android.html</div></div>
+<div class="card"><h3>Web</h3><p>Bilgisayar, tablet ya da telefonda herhangi bir tarayıcıda açılır. Tabağı 3D olarak çevirip inceleyebilirsiniz.</p>
+<a class="go" href="./">Web'de 3D aç</a>
+<div class="qr"><svg width="148" height="148" class="segno"><g transform="scale(4)"><path fill="#fff" d="M0 0h37v37h-37z"/><path class="qrline" stroke="#1c1b19" d="M2 2.5h7m1 0h1m2 0h2m3 0h5m1 0h2m2 0h7m-33 1h1m5 0h1m3 0h1m6 0h1m3 0h2m1 0h1m1 0h1m5 0h1m-33 1h1m1 0h3m1 0h1m3 0h2m2 0h3m3 0h4m2 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m6 0h2m3 0h1m3 0h1m1 0h1m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h1m1 0h1m5 0h4m1 0h1m1 0h2m1 0h1m1 0h3m1 0h1m-33 1h1m5 0h1m1 0h1m2 0h1m3 0h2m1 0h1m1 0h1m3 0h1m1 0h1m5 0h1m-33 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-23 1h1m1 0h1m1 0h3m1 0h1m1 0h2m1 0h2m-24 1h7m1 0h3m1 0h2m1 0h2m2 0h1m1 0h1m1 0h1m2 0h2m3 0h1m-32 1h2m5 0h2m2 0h4m3 0h2m2 0h1m2 0h2m1 0h2m1 0h1m-32 1h4m1 0h1m1 0h5m1 0h1m3 0h1m1 0h1m1 0h1m1 0h1m3 0h1m1 0h2m-30 1h2m3 0h1m1 0h1m6 0h1m1 0h1m2 0h1m1 0h1m2 0h1m1 0h3m1 0h1m-33 1h1m1 0h2m2 0h2m2 0h3m1 0h2m2 0h2m2 0h2m1 0h1m1 0h3m1 0h2m-31 1h2m1 0h1m1 0h3m4 0h2m2 0h3m5 0h1m4 0h2m-32 1h2m1 0h3m3 0h3m1 0h1m1 0h1m1 0h1m1 0h1m4 0h2m2 0h3m-32 1h1m2 0h2m4 0h5m6 0h3m1 0h4m1 0h2m-31 1h1m2 0h1m1 0h5m1 0h1m1 0h4m2 0h1m2 0h1m1 0h2m1 0h2m3 0h1m-33 1h2m3 0h1m1 0h3m1 0h3m3 0h4m2 0h1m2 0h2m1 0h2m1 0h1m-33 1h1m4 0h2m1 0h2m1 0h1m1 0h4m3 0h2m5 0h2m1 0h1m-31 1h2m1 0h1m1 0h1m2 0h1m1 0h1m1 0h2m4 0h8m1 0h4m1 0h1m-32 1h6m3 0h1m2 0h3m1 0h1m4 0h4m1 0h3m-30 1h3m1 0h1m3 0h3m1 0h1m1 0h1m1 0h5m1 0h1m3 0h1m2 0h1m2 0h1m-33 1h1m1 0h1m1 0h1m1 0h4m1 0h1m4 0h2m2 0h1m1 0h1m2 0h1m1 0h1m1 0h1m1 0h1m-32 1h1m1 0h1m1 0h2m1 0h2m2 0h1m1 0h1m1 0h3m2 0h2m4 0h1m3 0h2m-32 1h1m1 0h8m1 0h1m2 0h1m2 0h2m4 0h6m2 0h2m-25 1h5m1 0h3m2 0h2m1 0h1m1 0h1m3 0h1m1 0h1m1 0h1m-33 1h7m1 0h1m2 0h1m2 0h3m1 0h1m4 0h2m1 0h1m1 0h1m1 0h2m-32 1h1m5 0h1m1 0h3m1 0h1m1 0h1m2 0h5m1 0h2m3 0h4m-32 1h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h3m2 0h3m2 0h1m1 0h6m1 0h1m-32 1h1m1 0h3m1 0h1m1 0h1m2 0h1m2 0h8m3 0h1m2 0h2m2 0h1m-33 1h1m1 0h3m1 0h1m1 0h3m1 0h2m4 0h1m5 0h4m1 0h1m-30 1h1m5 0h1m1 0h2m2 0h1m1 0h2m1 0h1m2 0h2m4 0h1m1 0h3m-31 1h7m2 0h2m2 0h4m2 0h1m4 0h4m1 0h3"/></g></svg></div><div class="url">https://frknfrkn2.github.io/Tabak-AR-nizleme/</div></div>
+</div>
+<div class="copy"><h3 style="font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);margin-bottom:12px">Paylaşım için linkler</h3>
+<pre id="links">iOS&#x27;ta önizleme linki (iPhone, Safari): https://frknfrkn2.github.io/Tabak-AR-nizleme/TABAK01.usdz
+Android&#x27;de önizleme linki (Chrome): https://frknfrkn2.github.io/Tabak-AR-nizleme/android.html
+Web&#x27;de önizleme linki (her tarayıcı): https://frknfrkn2.github.io/Tabak-AR-nizleme/</pre><button onclick="navigator.clipboard.writeText(document.getElementById('links').innerText);this.textContent='Kopyalandı'">Linkleri kopyala</button></div>
+<footer>TABAK01 · 3D ve AR önizleme</footer></div></body></html>
